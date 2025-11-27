@@ -1,0 +1,73 @@
+/* style.css */
+
+/* Use Roboto Slab font */
+body {
+  font-family: 'Roboto Slab', serif;
+  background: linear-gradient(135deg, #000000, #ff007f);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* Card styling */
+.dark-card {
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 0, 127, 0.4);
+}
+
+/* Input fields styling */
+.input-dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #ff007f;
+  border-radius: 8px;
+}
+
+.input-dark::placeholder {
+  color: #ff99c1;
+}
+
+/* Pink buttons */
+.btn-pink {
+  background-color: #ff007f;
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-pink:hover {
+  background-color: #ff66b2;
+}
+
+/* Table hover effect */
+table tbody tr:hover {
+  background-color: rgba(255, 0, 127, 0.2);
+}
+
+/* Alert box styling */
+#alertBox {
+  margin-bottom: 20px;
+}
+
+/* Gradient text for header */
+.gradient-text {
+  background: linear-gradient(90deg, #ff007f, #ff66b2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  color: #ff99c1;
+}
+
+/* Footer text */
+footer {
+  color: #ff99c1;
+}
+
+.subheading {
+  color: #ff99c1; /* Pink */
+  font-weight: 500;
+}
